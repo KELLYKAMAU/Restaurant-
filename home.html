@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href="../static/files/css/bootstrap.css">
+    <link rel="stylesheet" href="../static/files/css/lightslider.css">
+    <link rel="stylesheet" href="../static/files/css/style.css">
+    <script src="../static/files/js/bootstrap.js"></script>
+    <script src="../static/files/js/jquery.js"></script>
+    <script src="../static/files/js/lightslider.js"></script>
+    <script src="../static/files/js/script.js"></script>
+    
+</head>
+<body>
+    <div class="container-fluid">
+        {% include 'navbar.html' %}
+        <br>
+        {% include 'carousel.html' %}
+        <br>
+        
+    
+        
+    <div class="d-flex bg-warning p-2 m-2">
+        <h4 class="text-white">Appetizers</h4>
+        <span class="ms-auto"><a href="#" class="btn btn-dark">See all</a></span>
+    </div>
+    <section class="slider p-4">
+        <ul class="cs-hidden autoWidth">
+            {%for record in appetizers%}
+            <li>
+                <div class="box">
+                    <div class="slide-img">
+                        <img src="../static/images/{{record[5]}}" alt="">
+                        <div class="overlay">
+                            <a href="/single/{{record[0]}}" class="buy-btn">Order now</a>
+                        </div>
+                    </div>
+                    <div class="detail-box">
+                        <b>{{record[1]}}</b>
+                        <b class="text-warning">{{record[3]}} KES</b>
+                    </div>
+                </div>
+            </li>
+            {%endfor%} 
+
+        </ul>
+    </section>
+    <br>
+       
+       
+       
+        <br>
+    <!-- <div class="d-flex bg-warning p-2 m-2">
+        <h4 class="text-white">Beverages</h4>
+        <span class="ms-auto"><a href="#" class="btn btn-dark">See all</a></span>
+    </div>
+    <section class="slider p-4">
+        <ul class="cs-hidden autoWidth">
+            {%for record in beverages%}
+            <li>
+                <div class="box">
+                    <div class="slide-img">
+                        <img src="../static/images/{{record[5]}}" alt="">
+                        <div class="overlay">
+                    
+                            <a href="/single/{{record[0]}}" class="buy-btn">Order now</a>
+                        </div>
+                    </div>
+                    <div class="detail-box">
+                        <b>{{record[1]}}</b>
+                        <b class="text-warning">{{record[3]}} KES</b>
+                    </div>
+                </div>
+            </li>
+            {%endfor%} 
+
+        </ul>
+    </section>
+    </div>
+    <br>
+    <div class="d-flex bg-warning p-2 m-2">
+        <h4 class="text-white">ColdDrinks</h4>
+        <span class="ms-auto"><a href="#" class="btn btn-dark">See all</a></span>
+    </div>
+    <section class="slider p-4">
+        <ul class="cs-hidden autoWidth">
+            {%for record in colddrinks%}
+            <li>
+                <div class="box">
+                    <div class="slide-img">
+                        <img src="../static/images/{{record[5]}}" alt="">
+                        <div class="overlay">
+                            <a href="/single/{{record[0]}}" class="buy-btn">Order now</a>
+                        </div>
+                    </div>
+                    <div class="detail-box">
+                        <b>{{record[1]}}</b>
+                        <b class="text-warning">{{record[3]}} KES</b>
+                    </div>
+                </div>
+            </li>
+           {%endfor%} 
+
+        </ul>
+    </section>
+    <br>
+    <div class="d-flex bg-warning p-2 m-2">
+        <h4 class="text-white">Dessert</h4>
+        <span class="ms-auto"><a href="#" class="btn btn-dark">See all</a></span>
+    </div>
+    <section class="slider p-4">
+        <ul class="cs-hidden autoWidth" style="list-style-type: none; padding: 0; margin: 0;">
+            {% for record in dessert %}
+            <li style="display: inline-block; margin-right: 5px;">
+                <div class="box">
+                    <div class="slide-img">
+                        <img src="../static/images/{{ record[5] }}" alt="image">
+                        <div class="overlay">
+                            <a href="/single/{{ record[0] }}" class="buy-btn">Order now</a>
+                        </div>
+                    </div>
+                    <div class="detail-box">
+                        <b>{{ record[1] }}</b>
+                        <b class="text-warning">{{ record[3] }} KES</b>
+                    </div>
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    
+    <br>
+    <div class="d-flex bg-warning p-2 m-2">
+        <h4 class="text-white">Meals</h4>
+        <span class="ms-auto"><a href="#" class="btn btn-dark">See all</a></span>
+    </div>
+    <section class="slider p-4">
+        <ul class="cs-hidden autoWidth">
+            {%for record in meals%}
+            <li>
+                <div class="box">
+                    <div class="slide-img">
+                        <img src="../static/images/{{record[5]}}" alt="">
+                        <div class="overlay">
+                    
+                            <a href="/single/{{record[0]}}" class="buy-btn">Order now</a>
+                        </div>
+                    </div>
+                    <div class="detail-box">
+                        <b>{{record[1]}}</b>
+                        <b class="text-warning">{{record[3]}} KES</b>
+                    </div>
+                </div>
+            </li>
+           {%endfor%} 
+
+        </ul>
+    </section>
+    <br> -->
+  
+</body>
+</html>

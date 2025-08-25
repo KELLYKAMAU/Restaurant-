@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>single</title>
+    <link rel="stylesheet" href="../static/files/css/bootstrap.css">
+    <link rel="stylesheet" href="../static/files/css/lightslider.css">
+    <link rel="stylesheet" href="../static/files/css/style.css">
+    <script src="../static/files/js/bootstrap.js"></script>
+    <script src="../static/files/js/jquery.js"></script>
+    <script src="../static/files/js/lightslider.js"></script>
+    <script src="../static/files/js/script.js"></script>
+</head>
+<body>
+    {%include 'dashboard.html'%}
+    {%include 'navbar.html'%}
+
+    <div class="container">
+        <section class="row">
+            <div class="col-md-4">
+                <img src="../static/images/{{single[5]}}" alt="" width="500" height="500"
+                class="img-thumbnail shadow p-3">
+                <br><br>
+                <h4 class="text-primary">{{single[1]}}</h4>
+                
+            </div>
+            <div class="col-md-8">
+                <p class="text-muted">{{single[2]}}</p>
+                <h5 class="text-success">{{single[3]}}</h5>
+                <b class="text-danger">category:{{single[4]}}</b>
+                <span class="badge bg-warning">Offer ongoing</span>
+                <br><br>
+                {%if session["key"]%}
+                <a href="#">
+                    <div class="card shadow p-5">
+                        <h5>Poduct Checkout</h5>
+                        <form action="/mpesa" method="post">
+                            <input type="tel" name="phone" placeholder="254xxxxxxxxx" class="form-control"><br>
+                            <input type="number" name="amount" value="{{single[3]}}" class="form-control" readonly><br>
+                            <input type="submit" value="Lipa na mpesa" class="btn btn-success">
+                        </form>
+                    </div><br><br>
+                </a>
+                {%else%}
+                <a href="/login" class="btn btn-dark">Sign in here to buy</a>
+                {%endif %}
+                
+               
+            </div>
+        </section>
+    </div>
+    {% include 'footer.html' %}
+</body>
+</html>

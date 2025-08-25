@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register page</title>
+    <link rel="stylesheet" href="../static/files/css/bootstrap.css">
+    <link rel="stylesheet" href="../static/files/css/lightslider.css">
+    <link rel="stylesheet" href="../static/files/css/style.css">
+    <script src="../static/files/js/bootstrap.js"></script>
+    <script src="../static/files/js/jquery.js"></script>
+    <script src="../static/files/js/lightslider.js"></script>
+    <script src="../static/files/js/script.js"></script>
+</head>
+<body>
+    {%include'navbar.html'%}
+    <br>
+    <div class="container">
+        <h5 class="text-info">{{message}}</h5>
+        <h5 class="text-danger">{{error}}</h5>
+        <h5 class="text-success">{{success}}</h5>
+        <section class="row">
+            <div class="col-md-6">
+                <form action="/register" method="post" enctype="multipart/form-data">
+                    <input type="text" name="user_name" placeholder="enter username" class="form-control"><br>
+                    <input type="tel" name="phone_number" placeholder="enter phone +254xxxxxxx" class="form-control"><br>
+                    <input type="email" name="user_email" placeholder="enter email" class="form-control"><br>
+                    <input type="password" name="password" placeholder="enter your password" class="form-control"><br>
+                    <input type="password" name="confirm" placeholder="confirm password" class="form-control"><br>
+                    <input type="file" name="user_image_name" class="form-control"><br>
+                    <input type="submit" value="register information" class="btn btn-success">
+
+                </form>
+            </div>
+            <div class="col-md-6"></div>
+        </section>
+    </div>
+    {%include 'footer.html'%}
+</body>
+</html>

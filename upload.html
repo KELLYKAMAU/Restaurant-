@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>upload</title>
+    <link rel="stylesheet" href="../static/files/css/bootstrap.css">
+</head>
+<body class="bg-secondary">
+    {% include 'navbar.html'%}
+    <div class="container">
+        <h4 class="text-info">{{message}}</h4>
+        <section class="row mt-3">
+            <div class="col-md-6">
+                <form action="/upload" method="post" enctype="multipart/form-data">
+                    <input type="text" name="product_name" placeholder="product_name" class="form-control"><br>
+                    <textarea name="product_desc" cols="30" rows="5" placeholder="product_desc" class="form-control"></textarea><br>
+                    <input type="number" name="product_cost" placeholder="product_cost" class="form-control"><br>
+                    <select name="product_category" class="form-control">
+                        <option value="beverages">Beverages</option>
+                        <option value="appetizers">Appetizers</option>
+                        <option value="colddrinks">Cold Drinks</option>
+                        <option value="dessert">Dessert</option>
+                       
+                        <option value="meals">Meals</option>
+                                      
+                    </select><br>
+                    <input type="file" name="product_image_name" class="form-control"><br>
+                    <input type="submit" value="upload food" class="btn btn-success">
+                </form>
+            </div>
+            <div class="col-md-6"></div>
+        </section>
+    </div>
+    {% include 'footer.html' %}
+</body>
+</html>

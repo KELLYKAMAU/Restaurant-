@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ data.title }}</title>
+</head>
+<body>
+    <h1>{{ data.title }}</h1>
+
+    <h2>Metrics</h2>
+    <ul>
+        {% for metric, value in data.metrics.items() %}
+        <li>{{ metric }}: {{ value }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Charts</h2>
+    {% for chart, values in data.charts.items() %}
+    <h3>{{ chart }}</h3>
+    <ul>
+        {% for value in values %}
+        <li>{{ value }}</li>
+        {% endfor %}
+    </ul>
+    {% endfor %}
+</body>
+</html>

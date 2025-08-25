@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery</title>
+<style>
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .photo {
+    margin: 10px;
+  }
+  .photo img {
+    width: 200px;
+    height: auto;
+  }
+  #seeAllBtn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<div class="gallery">
+  <div class="photo"><img src="photo1.jpg" alt="Photo 1"></div>
+  <div class="photo"><img src="photo2.jpg" alt="Photo 2"></div>
+  <div class="photo"><img src="photo3.jpg" alt="Photo 3"></div>
+  <!-- Add more photo divs as needed -->
+</div>
+
+<button id="seeAllBtn">See All</button>
+
+<script>
+  document.getElementById('seeAllBtn').addEventListener('click', function() {
+    // Show all photos
+    var photos = document.querySelectorAll('.photo');
+    photos.forEach(function(photo) {
+      photo.style.display = 'block';
+    });
+    // Hide the "See All" button after it's clicked
+    this.style.display = 'none';
+  });
+</script>
+
+</body>
+</html>
